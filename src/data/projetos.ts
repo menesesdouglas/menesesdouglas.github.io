@@ -115,7 +115,7 @@ export const projetos: Projeto[] = [
       "Landing page responsiva para uma barbearia de pequeno porte. Primeiro projeto de ciclo completo — da ideia à publicação — focado em consolidar fundamentos de HTML, CSS, JavaScript e design responsivo.",
     stack: ["HTML", "CSS", "JavaScript"],
     linkGithub: null,
-    linkDemo: null,
+    linkDemo: "https://lp-dalbarber.vercel.app/",
     destaque: false,
     detalhes: [
       {
