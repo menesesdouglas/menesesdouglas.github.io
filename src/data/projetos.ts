@@ -35,6 +35,20 @@ export const projetos: Projeto[] = [
     detalhes: [],
   },
   {
+    slug: "lexicon-engineer",
+    titulo: "Lexicon Engineer",
+    subtitulo: "Web book de vocabulário e definições",
+    status: "concluido",
+    categoria: "Frontend · Web Book",
+    resumo:
+      "Livro web interativo para consulta de definições, sinônimos e exemplos de uso de palavras. Interface limpa e responsiva, focada em leitura e usabilidade.",
+    stack: ["JavaScript", "HTML", "CSS", "API"],
+    linkGithub: null,
+    linkDemo: "https://lexiconengineer.vercel.app/",
+    destaque: false,
+    detalhes: [],
+  },
+  {
     slug: "dal-barber",
     titulo: "DaL Barber",
     subtitulo: "Landing page para barbearia",
