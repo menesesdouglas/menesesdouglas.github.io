@@ -12,8 +12,6 @@ const statusLabel: Record<Projeto["status"], string> = {
   planejamento: "Em planejamento",
   concluido: "Concluído",
 };
-
-const temDetalhes = projeto.detalhes.length > 0;
 ---
 <article class:list={["card", { destaque: projeto.destaque }]}>
   <div class="head">
@@ -30,20 +28,6 @@ const temDetalhes = projeto.detalhes.length > 0;
   <ul class="stack" aria-label="Stack do projeto">
     {projeto.stack.map((t) => <li><Badge label={t} /></li>)}
   </ul>
-
-  {temDetalhes && (
-    <details class="detalhes">
-      <summary>Ver detalhes técnicos</summary>
-      <div class="detalhes-content">
-        {projeto.detalhes.map((secao) => (
-          <section>
-            <h4>{secao.titulo}</h4>
-            {secao.paragrafos.map((p) => <p>{p}</p>)}
-          </section>
-        ))}
-      </div>
-    </details>
-  )}
 
   <div class="actions">
     {projeto.linkGithub && (
@@ -123,58 +107,6 @@ const temDetalhes = projeto.detalhes.length > 0;
     padding: 0;
     margin: 0;
     list-style: none;
-  }
-  .detalhes {
-    border-top: 1px solid var(--color-border);
-    padding-top: 1rem;
-  }
-  .detalhes summary {
-    cursor: pointer;
-    list-style: none;
-    font-size: 0.875rem;
-    font-weight: 500;
-    color: var(--color-accent);
-    padding: 0.25rem 0;
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    user-select: none;
-  }
-  .detalhes summary::-webkit-details-marker { display: none; }
-  .detalhes summary::before {
-    content: "▸";
-    display: inline-block;
-    transition: transform 0.2s;
-    font-size: 0.75rem;
-  }
-  .detalhes[open] summary::before {
-    transform: rotate(90deg);
-  }
-  .detalhes summary:hover {
-    text-decoration: underline;
-  }
-  .detalhes-content {
-    margin-top: 1rem;
-    display: flex;
-    flex-direction: column;
-    gap: 1.25rem;
-  }
-  .detalhes-content h4 {
-    margin: 0 0 0.5rem;
-    font-size: 0.875rem;
-    font-family: var(--font-mono);
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: var(--color-accent);
-  }
-  .detalhes-content p {
-    margin: 0 0 0.75rem;
-    color: var(--color-text-soft);
-    font-size: 0.9375rem;
-    line-height: 1.7;
-  }
-  .detalhes-content p:last-child {
-    margin-bottom: 0;
   }
   .actions {
     display: flex;
