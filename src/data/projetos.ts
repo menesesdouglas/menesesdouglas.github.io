@@ -21,6 +21,20 @@ export interface Projeto {
 
 export const projetos: Projeto[] = [
   {
+    slug: "task-tracker-cli",
+    titulo: "Task Tracker CLI",
+    subtitulo: "Gerenciador de tarefas em linha de comando",
+    status: "concluido",
+    categoria: "Backend · CLI",
+    resumo:
+      "Aplicação CLI em Python para gerenciamento de tarefas com persistência em JSON. Suporte a adicionar, listar, atualizar, marcar como concluída e deletar tarefas. Projeto para consolidar fundamentos de Python, manipulação de arquivos e argumentos de linha de comando.",
+    stack: ["Python", "CLI", "JSON"],
+    linkGithub: "https://github.com/menesesdouglas/Task-Tracker-CLI-Python",
+    linkDemo: null,
+    destaque: true,
+    detalhes: [],
+  },
+  {
     slug: "dal-barber",
     titulo: "DaL Barber",
     subtitulo: "Landing page para barbearia",
